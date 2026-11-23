@@ -1,6 +1,6 @@
 cask "saytype" do
-  version "1.1.3"
-  sha256 "23c1b198677a526684e1c541c44b461f0adf9bd7c204a0d8597d477e429f4e89"
+  version "1.1.6"
+  sha256 "aaea9ceefbc699298ff2d8b5ec3b48e804eebf59ec29feba95f7da7019ce93e1"
 
   url "https://github.com/RaphaelMitas/saytype/releases/download/v#{version}/Saytype-#{version}.zip"
   name "Saytype"
